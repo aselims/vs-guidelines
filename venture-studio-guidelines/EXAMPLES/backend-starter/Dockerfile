@@ -1,16 +1,16 @@
 # Minimal NestJS production image (Node 20)
-FROM node:20-alpine AS deps
+FROM node:22-alpine AS deps
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci --omit=dev=false
 
-FROM node:20-alpine AS build
+FROM node:22-alpine AS build
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 RUN npx prisma generate && npm run build
 
-FROM node:20-alpine AS runner
+FROM node:22-alpine AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 RUN addgroup -S nodejs && adduser -S node -G nodejs
@@ -20,4 +20,3 @@ COPY --from=build /app/prisma ./prisma
 USER node
 EXPOSE 4000
 CMD ["node", "dist/main.js"]
-

@@ -27,4 +27,4 @@ Follow this checklist when starting a new project or joining an existing one:
 - Backend starter: `EXAMPLES/backend-starter`
 - Orchestrate locally: `EXAMPLES/docker-compose.yml`
 
-All TypeScript examples target Node.js 20+ and modern frameworks (Next.js 14+, NestJS 10+). Use these as references or as a base to scaffold new services.
+All TypeScript examples target Node.js 22+ and modern frameworks (Next.js 15+, NestJS 11+). Use these as references or as a base to scaffold new services.
