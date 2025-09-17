@@ -1,4 +1,4 @@
-# Minimal NestJS production image (Node 20)
+# Minimal NestJS production image
 FROM node:22-alpine AS deps
 WORKDIR /app
 COPY package*.json ./

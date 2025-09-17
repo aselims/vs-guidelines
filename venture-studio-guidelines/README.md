@@ -27,4 +27,10 @@ Follow this checklist when starting a new project or joining an existing one:
 - Backend starter: `EXAMPLES/backend-starter`
 - Orchestrate locally: `EXAMPLES/docker-compose.yml`
 
+Or use the scaffold CLI to generate a new project with installs:
+
+```bash
+bash venture-studio-guidelines/scripts/scaffold.sh my-app
+```
+
 All TypeScript examples target Node.js 22+ and modern frameworks (Next.js 15+, NestJS 11+). Use these as references or as a base to scaffold new services.
